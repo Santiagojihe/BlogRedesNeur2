@@ -33,6 +33,10 @@ Juan Diego Cifuentes - jucifuenteso@unal.edu.co
 
 <https://github.com/jucifuenteso/Redes-neuronales-yalgoritmos-bioinspirados>
 
+## Enlace a la aplicación desplegada
+
+<https://redes-neuronales-yalgoritmos-bioinspirados-aiapuforpvjyjh7tuh2.streamlit.app/>
+
 ---
 
 ## Parte 1: probabilidad de incumplimiento (PD)
