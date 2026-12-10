@@ -5,11 +5,11 @@ permalink: /trabajo1/
 
 # Trabajo 1 – Optimización numérica, metaheurística y combinatoria
 
-**Presentado por:**
-Santiago Jimenez Henao
-Catalina Arango Sierra
-Sara Castano Montoya
-Juan Diego Cifuentes
+**Presentado por:**  
+Santiago Jimenez Henao - sjimenezhe@unal.edu.co  
+Catalina Arango Sierra - carangosi@unal.edu.co  
+Sara Castano Montoya - scastanomo@unal.edu.co  
+Juan Diego Cifuentes - jucifuenteso@unal.edu.co
 
 **Profesor:** Juan David Ospina Arango
 

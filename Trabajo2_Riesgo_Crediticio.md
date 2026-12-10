@@ -6,10 +6,10 @@ permalink: /trabajo2/
 # Trabajo 2 – Perceptrón multicapa para riesgo de crédito: PD, LGD y pérdida esperada
 
 **Presentado por:**  
-Santiago Jimenez Henao  
-Catalina Arango Sierra  
-Sara Castano Montoya  
-Juan Diego Cifuentes
+Santiago Jimenez Henao - sjimenezhe@unal.edu.co  
+Catalina Arango Sierra - carangosi@unal.edu.co  
+Sara Castano Montoya - scastanomo@unal.edu.co  
+Juan Diego Cifuentes - jucifuenteso@unal.edu.co
 
 **Profesor:** Juan David Ospina Arango
 
