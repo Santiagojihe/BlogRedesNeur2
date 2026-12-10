@@ -1,0 +1,6 @@
+title: Redes Neuronales y Algoritmos Bioinspirados
+description: Trabajos de la asignatura Redes Neuronales y Algoritmos Bioinspirados.
+theme: minima
+markdown: kramdown
+kramdown:
+  toc_levels: 2..3
